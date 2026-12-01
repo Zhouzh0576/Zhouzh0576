@@ -5,8 +5,9 @@ Currently working on embedded systems and computer vision; my recent project is 
 vision-guided laser pointing system built from the ground up.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zhouzh0576&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zhouzh0576&theme=tokyonight" alt="Contribution streak" />
+  <img src="https://img.shields.io/github/followers/Zhouzh0576?style=for-the-badge&logo=github&label=Followers&color=1f6feb" alt="Followers" />
+  <img src="https://img.shields.io/github/repos/Zhouzh0576?style=for-the-badge&logo=github&label=Repos&color=2ea043" alt="Repositories" />
+  <img src="https://img.shields.io/github/contributions/Zhouzh0576?style=for-the-badge&logo=github&label=Contributions&color=8957e5" alt="Contributions" />
 </p>
 
 ## 🛠 Tech Stack
