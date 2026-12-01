@@ -6,8 +6,8 @@ vision-guided laser pointing system built from the ground up.
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Zhouzh0576?style=for-the-badge&logo=github&label=Followers&color=1f6feb" alt="Followers" />
-  <img src="https://img.shields.io/github/repos/Zhouzh0576?style=for-the-badge&logo=github&label=Repos&color=2ea043" alt="Repositories" />
-  <img src="https://img.shields.io/github/contributions/Zhouzh0576?style=for-the-badge&logo=github&label=Contributions&color=8957e5" alt="Contributions" />
+  <img src="https://img.shields.io/github/stars/Zhouzh0576/VLABS?style=for-the-badge&logo=github&label=VLABS%20Stars&color=2ea043" alt="Stars" />
+  <img src="https://img.shields.io/github/license/Zhouzh0576/VLABS?style=for-the-badge&logo=github&label=VLABS%20License&color=8957e5" alt="License" />
 </p>
 
 ## 🛠 Tech Stack
