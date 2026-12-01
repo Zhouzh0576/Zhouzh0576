@@ -23,7 +23,7 @@
 | [VLABS](https://github.com/Zhouzh0576/VLABS) | Python · OpenCV · STM32 | 视觉引导的激光指向系统。自动识别 8 个图形、局部加权二次标定、面向舵机死区的单向逼近，8/8 达标、平均 9.18px、23.41s 完成一轮，支持复位键重复触发。 |
 | _下一个项目_ | — | _待补充_ |
 
-![Laser aiming demo](https://raw.githubusercontent.com/Zhouzh0576/laser-aiming/main/assets/demo.gif)
+![Laser aiming demo](https://raw.githubusercontent.com/Zhouzh0576/VLABS/main/assets/demo.gif)
 
 ## 📊 最近在做什么
 
