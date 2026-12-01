@@ -32,7 +32,8 @@ vision-guided laser pointing system built from the ground up.
 
 ## 📫 Get in Touch
 
-Email: your@email.com · Blog: your-blog.com · Zhihu: your-name
+- **Email**: [591836169@qq.com](mailto:591836169@qq.com)
+- **WeChat**: `Zzh05076`
 
 ---
 
